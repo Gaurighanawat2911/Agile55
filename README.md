@@ -1,8 +1,8 @@
-Project Title:Smart Project Management System
+Project Title: Smart Project Management System
 
-Project Description:simple web-based application to manage projects, assign tasks, track progress, and manage deadlines.
+Project Description: simple web-based application to manage projects, assign tasks, track progress, and manage deadlines.
 
-Team Members
+Team Members:
 
 1. Samruddhi Gawali
 2. Sakshi Gandhale
